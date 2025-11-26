@@ -1,0 +1,7 @@
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\bin\Debug\Xndir2.exe.config
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\bin\Debug\Xndir2.exe
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\bin\Debug\Xndir2.pdb
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\obj\Debug\Xndir2.csproj.AssemblyReference.cache
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\obj\Debug\Xndir2.csproj.CoreCompileInputs.cache
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\obj\Debug\Xndir2.exe
+C:\Users\Deghoyan\Desktop\Xndir2\Xndir2\obj\Debug\Xndir2.pdb
